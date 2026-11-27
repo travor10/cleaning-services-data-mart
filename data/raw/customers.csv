@@ -1,0 +1,61 @@
+customer_id,customer_name,customer_type,city
+C001,"Rodriguez, Figueroa and Sanchez",Developer,KAMPALA
+C002,Doyle Ltd,Commercial,Kampala
+C003,"Mcclain, Miller and Henderson",Developer,Kampala
+C004,Davis and Sons,Developer,Kampala
+C005,Alyssa Gonzalez,Residential,KAMPALA
+C006,Kimberly Robinson,Residential,Mukono
+C007,"Ramirez, Booth and Blake",Developer,Kampala
+C008,Wolfe LLC,Developer,Mukono
+C009,Moore-Bernard,Commercial,Mukono
+C010,Brandon Davis,Residential,Kampala
+C011,Munoz-Roman,Commercial,Entebbe
+C012,"Stevens, Martinez and Nielsen",Commercial,KAMPALA
+C013,Edward Fuller,Residential,Entebbe
+C014,Ray-Bush,Developer,Entebbe
+C015,Stanley LLC,Developer,Entebbe
+C016,Wyatt Inc,Commercial,Kampala
+C017,Ramirez-Reid,Developer,Mukono
+C018,Martin-Kelly,Commercial,Mukono
+C019,Mia Sutton,Residential,Kampala
+C020,Lynch and Sons,Commercial,Kampala
+C021,Danielle Ford,Residential,Entebbe
+C022,Mayo-Bowman,Developer,Entebbe
+C023,"Robinson, Nguyen and Tate",Commercial,Kampala
+C024,Perez Inc,Developer,Mukono
+C025,Morales-Jones,Developer,Mukono
+C026,"Walter, Edwards and Rios",Developer,Kampala
+C027,Wilkerson-Day,Commercial,Entebbe
+C028,Baker and Sons,Developer,Mukono
+C029,"Hoffman, Baker and Richards",Developer,Entebbe
+C030,Jennifer Robinson,Residential,Kampala
+C031,Hicks Inc,Commercial,Entebbe
+C032,Shannon Hernandez,Residential,Mukono
+C033,Conner Group,Commercial,Kampala
+C034,"Brown, James and Ferrell",Commercial,Mukono
+C035,"King, Tran and Dunlap",Commercial,Kampala
+C036,"Le, Maldonado and Herrera",Developer,Mukono
+C037,Mack-Peterson,Developer,Entebbe
+C038,Graham-Chavez,Commercial,Entebbe
+C039,Sherri Baker,Residential,Mukono
+C040,Cassandra Gaines,Residential,Kampala
+C041,Elizabeth Fowler,Residential,Mukono
+C042,Brittany Farmer,Residential,Entebbe
+C043,"Ashley, Nielsen and Sellers",Commercial,Mukono
+C044,"Nguyen, Smith and Hickman",Developer,Kampala
+C045,Sandra Parker,Residential,Mukono
+C046,Allen PLC,Commercial,Mukono
+C047,Miller Group,Commercial,Entebbe
+C048,Vanessa Patel,Residential,Mukono
+C049,Anderson Group,Commercial,Mukono
+C050,"Martin, Rose and Obrien",Developer,Kampala
+C051,Hickman Ltd,Commercial,Mukono
+C052,Michelle Ross,Residential,Kampala
+C053,Jacqueline Lam,Residential,Mukono
+C054,Martinez-Walker,Developer,Kampala
+C055,Smith-Spencer,Commercial,KAMPALA
+C056,"Robinson, Jones and Welch",Commercial,Entebbe
+C057,Taylor Heath,Residential,Mukono
+C058,David Caldwell,Residential,Mukono
+C059,Carlos Walls,Residential,Mukono
+C060,Kaitlyn Mueller,Residential,Mukono
